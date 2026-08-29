@@ -1,0 +1,1815 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>免费A网站_特色玩法解析</title>
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <meta name="description" content="176精品复古传奇私服作为经典1.76版本高度还原的怀旧服，凭借原汁原味的战法道三职业玩法、稳定流畅的服务器环境和超高爆率体验，深受传奇老玩家喜爱。每日更新版本活动，登录即送装备礼包，散人打金无忧，即刻加入开启你的热血沙巴克之旅！">
+    <meta name="keywords" content="176精品复古传奇私服,复古传奇,176传奇,1.76传奇私服,传奇私服,沙巴克,战法道,散人打金">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        :root {
+            --color-primary: #d4a574;
+            --color-primary-dark: #b3814f;
+            --color-primary-light: #f0cfa3;
+            --color-bg: #0b0e14;
+            --color-bg-alt: #141a24;
+            --color-card: rgba(255, 255, 255, 0.06);
+            --color-card-hover: rgba(255, 255, 255, 0.11);
+            --color-card-border: rgba(255, 255, 255, 0.1);
+            --color-text: #f2e9df;
+            --color-text-muted: #8fa3b0;
+            --color-accent: #e07a3f;
+            --color-gold: #c9a227;
+            --radius-pill: 70px;
+            --radius-round: 24px;
+            --font-size-base: 16px;
+            --line-height-base: 1.9;
+            --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.3);
+            --shadow-hover: 0 16px 40px rgba(0, 0, 0, 0.45);
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+            font-size: var(--font-size-base);
+            line-height: var(--line-height-base);
+            color: var(--color-text);
+            background: var(--color-bg);
+            overflow-x: hidden;
+        }
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+        ul {
+            list-style: none;
+        }
+        /* 顶部滚动进度条 */
+        .page-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+            z-index: 9999;
+            width: 0%;
+            transition: width 0.1s;
+        }
+        /* ==================== 导航栏 ==================== */
+        .site-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(11, 14, 20, 0.9);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            height: 42px;
+        }
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+            border: 2px solid var(--color-primary);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-primary);
+            font-size: 20px;
+            background: rgba(212, 165, 116, 0.1);
+            flex-shrink: 0;
+            transition: transform 0.3s;
+        }
+        .logo:hover .logo-icon {
+            transform: rotate(-6deg) scale(1.05);
+        }
+        .logo-text {
+            font-size: 17px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            white-space: nowrap;
+            background: linear-gradient(135deg, var(--color-primary-light), var(--color-primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .nav-menu {
+            display: flex;
+            gap: 32px;
+        }
+        .nav-menu a {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--color-text-muted);
+            transition: color 0.3s;
+            padding: 6px 2px;
+            position: relative;
+        }
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--color-primary);
+            transition: width 0.3s;
+        }
+        .nav-menu a:hover {
+            color: var(--color-primary-light);
+        }
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+        /* ==================== Banner ==================== */
+        .hero {
+            position: relative;
+            min-height: 600px;
+            height: 65vh;
+            background: linear-gradient(135deg, #0b0e14 0%, #1a2535 50%, #0f1923 100%);
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+        }
+        #particle-canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            pointer-events: none;
+        }
+        .hero::before,
+        .hero::after {
+            content: '';
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(60px);
+            opacity: 0.30;
+            z-index: 0;
+        }
+        .hero::before {
+            width: 400px;
+            height: 400px;
+            background: var(--color-primary);
+            top: -80px;
+            right: 10%;
+            animation: floatBlob 8s ease-in-out infinite alternate;
+        }
+        .hero::after {
+            width: 350px;
+            height: 350px;
+            background: var(--color-accent);
+            bottom: -60px;
+            left: 15%;
+            animation: floatBlob 10s ease-in-out infinite alternate-reverse;
+        }
+        @keyframes floatBlob {
+            0% {
+                transform: translateY(0) scale(1);
+            }
+            100% {
+                transform: translateY(-25px) scale(1.08);
+            }
+        }
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            position: relative;
+            z-index: 2;
+        }
+        .hero-left {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 20px;
+        }
+        .hero-tag {
+            background: rgba(255, 255, 255, 0.12);
+            color: var(--color-text);
+            border-radius: 40px;
+            padding: 8px 20px;
+            font-size: 14px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            backdrop-filter: blur(6px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+        .hero-tag i {
+            color: var(--color-primary);
+        }
+        .hero-left h1 {
+            font-size: 44px;
+            font-weight: 800;
+            line-height: 1.25;
+            color: var(--color-text);
+            letter-spacing: 2px;
+        }
+        .hero-desc {
+            color: #b8c4ce;
+            font-size: 16px;
+            line-height: 1.9;
+            max-width: 440px;
+        }
+        .hero-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .hero-tags span {
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 30px;
+            padding: 6px 16px;
+            font-size: 13px;
+            color: var(--color-text-muted);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(4px);
+        }
+        .hero-buttons {
+            display: flex;
+            gap: 14px;
+            margin-top: 6px;
+        }
+        .btn-primary,
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 28px;
+            border-radius: 40px;
+            font-size: 15px;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+        }
+        .btn-primary {
+            background: var(--color-primary);
+            color: #0b0e14;
+        }
+        .btn-primary:hover {
+            background: var(--color-primary-light);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(212, 165, 116, 0.3);
+        }
+        .btn-secondary {
+            background: transparent;
+            border-color: rgba(255, 255, 255, 0.3);
+            color: var(--color-text);
+        }
+        .btn-secondary:hover {
+            border-color: var(--color-primary);
+            color: var(--color-primary-light);
+            transform: translateY(-3px);
+        }
+        /* 监控窗口 */
+        .hero-right {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .monitor-window {
+            width: 100%;
+            max-width: 520px;
+            background: #0d1117;
+            border: 2px solid #2a3340;
+            border-radius: 16px;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.04);
+            overflow: hidden;
+            animation: monitorFloat 4s ease-in-out infinite alternate;
+        }
+        @keyframes monitorFloat {
+            0% {
+                transform: translateY(0);
+            }
+            100% {
+                transform: translateY(-10px);
+            }
+        }
+        .monitor-status {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 16px;
+            background: rgba(255, 255, 255, 0.03);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .monitor-status .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+        .monitor-status .red {
+            background: #ff5f56;
+        }
+        .monitor-status .yellow {
+            background: #ffbd2e;
+        }
+        .monitor-status .green {
+            background: #27c93f;
+        }
+        .monitor-title {
+            margin-left: 8px;
+            font-size: 13px;
+            color: var(--color-text-muted);
+        }
+        .monitor-body {
+            display: flex;
+            padding: 24px;
+            gap: 16px;
+            align-items: center;
+        }
+        .monitor-left {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            width: 25%;
+        }
+        .product-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #0b0e14;
+            font-size: 26px;
+        }
+        .product-name {
+            font-size: 12px;
+            text-align: center;
+            color: var(--color-text-muted);
+            line-height: 1.4;
+        }
+        .monitor-center {
+            width: 35%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .ring-gauge {
+            width: 120px;
+            height: 120px;
+        }
+        .ring-bg {
+            fill: none;
+            stroke: rgba(255, 255, 255, 0.1);
+            stroke-width: 8;
+        }
+        .ring-fg {
+            fill: none;
+            stroke: var(--color-primary);
+            stroke-width: 8;
+            stroke-linecap: round;
+            stroke-dasharray: 314;
+            stroke-dashoffset: 44;
+            transform: rotate(-90deg);
+            transform-origin: center;
+            animation: ringPulse 3s ease-in-out infinite;
+        }
+        @keyframes ringPulse {
+            0%,
+            100% {
+                stroke-dashoffset: 44;
+            }
+            50% {
+                stroke-dashoffset: 80;
+            }
+        }
+        .ring-text {
+            margin-top: 10px;
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--color-primary-light);
+            text-align: center;
+        }
+        .monitor-right {
+            width: 30%;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .stat-item {
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 12px;
+            padding: 8px 12px;
+            display: flex;
+            flex-direction: column;
+        }
+        .stat-label {
+            font-size: 12px;
+            color: var(--color-text-muted);
+        }
+        .stat-value {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--color-text);
+        }
+        /* ==================== 通用section ==================== */
+        .section {
+            padding: 80px 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+        .section-header h2 {
+            font-size: 34px;
+            font-weight: 800;
+            color: var(--color-text);
+            letter-spacing: 1px;
+        }
+        .section-header p {
+            color: var(--color-text-muted);
+            margin-top: 8px;
+            font-size: 16px;
+        }
+        .section-divider {
+            width: 60px;
+            height: 3px;
+            background: var(--color-primary);
+            border-radius: 3px;
+            margin: 16px auto 0;
+        }
+        /* ==================== 核心优势 ==================== */
+        #section-advantage {
+            background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-bg-alt) 100%);
+            padding: 80px 24px;
+        }
+        #section-advantage .section-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .advantage-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+            margin-top: 40px;
+        }
+        .advantage-card {
+            background: var(--color-card);
+            border: 1px solid var(--color-card-border);
+            border-radius: var(--radius-pill);
+            padding: 36px 30px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            transition: all 0.4s;
+            box-shadow: var(--shadow-card);
+        }
+        .advantage-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(212, 165, 116, 0.3);
+            box-shadow: var(--shadow-hover);
+            background: var(--color-card-hover);
+        }
+        .advantage-icon {
+            width: 72px;
+            height: 72px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            color: #0b0e14;
+            transition: transform 0.3s;
+        }
+        .advantage-card:hover .advantage-icon {
+            transform: scale(1.1) rotate(5deg);
+        }
+        .advantage-card h3 {
+            font-size: 19px;
+            font-weight: 700;
+            color: var(--color-text);
+            margin-bottom: 12px;
+        }
+        .advantage-card p {
+            color: var(--color-text-muted);
+            font-size: 14px;
+            line-height: 1.8;
+        }
+        /* ==================== 精选视频 ==================== */
+        #section-video {
+            padding: 80px 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            margin-top: 40px;
+        }
+        .video-card {
+            background: var(--color-card);
+            border: 1px solid var(--color-card-border);
+            border-radius: var(--radius-round);
+            overflow: hidden;
+            transition: all 0.4s;
+            box-shadow: var(--shadow-card);
+        }
+        .video-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(212, 165, 116, 0.3);
+            box-shadow: var(--shadow-hover);
+        }
+        .video-thumbnail {
+            position: relative;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .video-thumbnail .category-tag {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: rgba(0, 0, 0, 0.55);
+            border-radius: 20px;
+            padding: 6px 14px;
+            font-size: 12px;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            z-index: 2;
+            backdrop-filter: blur(4px);
+        }
+        .play-btn {
+            width: 60px;
+            height: 60px;
+            background: rgba(255, 255, 255, 0.2);
+            border: 2px solid rgba(255, 255, 255, 0.6);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 24px;
+            backdrop-filter: blur(8px);
+            transition: all 0.3s;
+            z-index: 2;
+        }
+        .video-card:hover .play-btn {
+            background: var(--color-primary);
+            border-color: var(--color-primary);
+            transform: scale(1.1);
+        }
+        .video-duration {
+            position: absolute;
+            bottom: 12px;
+            right: 12px;
+            background: rgba(0, 0, 0, 0.65);
+            border-radius: 20px;
+            padding: 4px 12px;
+            font-size: 12px;
+            color: #fff;
+            z-index: 2;
+        }
+        .video-info {
+            padding: 20px;
+        }
+        .video-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--color-text);
+            margin-bottom: 8px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .video-desc {
+            color: var(--color-text-muted);
+            font-size: 14px;
+            line-height: 1.8;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 14px;
+        }
+        .video-meta {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 12px;
+            font-size: 13px;
+            color: var(--color-text-muted);
+        }
+        .video-meta span i {
+            margin-right: 4px;
+            color: var(--color-primary);
+        }
+        .video-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .tag-video {
+            background: var(--color-primary);
+            color: #0b0e14;
+            border-radius: 20px;
+            padding: 4px 14px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        .tag {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--color-text-muted);
+            border-radius: 20px;
+            padding: 4px 14px;
+            font-size: 12px;
+        }
+        /* ==================== 相关资讯 ==================== */
+        #section-news {
+            background: var(--color-bg-alt);
+            padding: 80px 24px;
+        }
+        #section-news .section-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            margin-top: 40px;
+            grid-auto-rows: 1fr;
+        }
+        .news-card {
+            background: var(--color-card);
+            border: 1px solid var(--color-card-border);
+            border-radius: var(--radius-round);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            min-height: 260px;
+            transition: all 0.4s;
+            box-shadow: var(--shadow-card);
+        }
+        .news-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(212, 165, 116, 0.3);
+            box-shadow: var(--shadow-hover);
+        }
+        .news-date {
+            font-size: 13px;
+            color: var(--color-primary);
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+        .news-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--color-text);
+            line-height: 1.5;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 52px;
+            margin-bottom: 10px;
+        }
+        .news-summary {
+            color: var(--color-text-muted);
+            font-size: 14px;
+            line-height: 1.8;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            flex: 1;
+            margin-bottom: 14px;
+        }
+        .news-link {
+            margin-top: auto;
+            font-size: 14px;
+            color: var(--color-primary);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .news-link:hover {
+            color: var(--color-primary-light);
+        }
+        /* ==================== FAQ ==================== */
+        #section-faq {
+            padding: 80px 24px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .faq-list {
+            margin-top: 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .faq-item {
+            background: var(--color-card);
+            border: 1px solid var(--color-card-border);
+            border-radius: var(--radius-round);
+            overflow: hidden;
+            transition: all 0.3s;
+        }
+        .faq-item:hover {
+            border-color: rgba(212, 165, 116, 0.25);
+        }
+        .faq-item.active {
+            border-color: rgba(212, 165, 116, 0.35);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+        }
+        .faq-question {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 20px 24px;
+            cursor: pointer;
+            user-select: none;
+        }
+        .faq-question i {
+            color: var(--color-primary);
+            font-size: 20px;
+            width: 32px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+        .faq-question h3 {
+            flex: 1;
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--color-primary);
+            line-height: 1.5;
+        }
+        .faq-toggle {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            color: var(--color-text-muted);
+            transition: all 0.3s;
+        }
+        .faq-item.active .faq-toggle {
+            transform: rotate(180deg);
+            background: var(--color-primary);
+            color: #0b0e14;
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+            padding: 0 24px 0 60px;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 600px;
+            padding-bottom: 20px;
+        }
+        .faq-answer-list {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        .faq-answer-list li {
+            position: relative;
+            padding: 6px 0 6px 16px;
+            color: var(--color-text-muted);
+            font-size: 15px;
+            line-height: 1.8;
+        }
+        .faq-answer-list li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 15px;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--color-primary);
+        }
+        /* ==================== 评论留言 ==================== */
+        #section-comment {
+            padding: 80px 24px;
+            background: var(--color-bg-alt);
+        }
+        .comment-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            gap: 36px;
+            margin-top: 40px;
+            border-radius: var(--radius-round);
+            background: var(--color-card);
+            border: 1px solid var(--color-card-border);
+            padding: 36px;
+            box-shadow: var(--shadow-card);
+        }
+        .comment-form-wrap {
+            width: 36%;
+            flex-shrink: 0;
+        }
+        .comment-form-wrap .inner-card {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: var(--radius-round);
+            padding: 28px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .comment-form-wrap input,
+        .comment-form-wrap textarea {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            padding: 14px 20px;
+            color: var(--color-text);
+            font-size: 15px;
+            font-family: inherit;
+            transition: border-color 0.3s;
+            outline: none;
+            resize: vertical;
+        }
+        .comment-form-wrap input {
+            height: 50px;
+        }
+        .comment-form-wrap textarea {
+            min-height: 140px;
+            line-height: 1.7;
+        }
+        .comment-form-wrap input:focus,
+        .comment-form-wrap textarea:focus {
+            border-color: var(--color-primary);
+        }
+        .comment-submit-btn {
+            align-self: flex-start;
+            background: var(--color-primary);
+            border: none;
+            border-radius: 30px;
+            padding: 12px 28px;
+            color: #0b0e14;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s;
+        }
+        .comment-submit-btn:hover {
+            background: var(--color-primary-light);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 165, 116, 0.3);
+        }
+        .comment-list-wrap {
+            flex: 1;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        .comment-scroll {
+            height: 600px;
+            overflow-y: auto;
+            padding-right: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            scrollbar-width: thin;
+            scrollbar-color: var(--color-primary) transparent;
+        }
+        .comment-scroll::-webkit-scrollbar {
+            width: 6px;
+        }
+        .comment-scroll::-webkit-scrollbar-thumb {
+            background: var(--color-primary);
+            border-radius: 10px;
+        }
+        .comment-card {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 20px;
+            padding: 18px 20px;
+            transition: border-color 0.3s;
+        }
+        .comment-card:hover {
+            border-color: rgba(212, 165, 116, 0.2);
+        }
+        .comment-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+        .comment-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #0b0e14;
+            font-size: 14px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        .comment-nickname {
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--color-text);
+            flex: 1;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .comment-time {
+            font-size: 12px;
+            color: var(--color-text-muted);
+            white-space: nowrap;
+        }
+        .comment-tag-row {
+            margin-bottom: 8px;
+        }
+        .comment-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: rgba(212, 165, 116, 0.1);
+            border-radius: 20px;
+            padding: 3px 12px;
+            font-size: 12px;
+            color: var(--color-primary-light);
+        }
+        .comment-content {
+            color: var(--color-text-muted);
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+        .comment-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .comment-reply-btn {
+            font-size: 13px;
+            color: var(--color-text-muted);
+            cursor: pointer;
+            background: none;
+            border: none;
+            transition: color 0.3s;
+        }
+        .comment-reply-btn:hover {
+            color: var(--color-primary);
+        }
+        .comment-actions {
+            display: flex;
+            gap: 14px;
+            font-size: 13px;
+            color: var(--color-text-muted);
+        }
+        .comment-actions span {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+        }
+        .comment-actions .fa-thumbs-up:hover {
+            color: var(--color-primary);
+        }
+        .comment-actions .fa-comment:hover {
+            color: var(--color-primary);
+        }
+        .comment-tip {
+            text-align: center;
+            padding: 12px 0 0;
+            font-size: 13px;
+            color: var(--color-text-muted);
+        }
+        .comment-tip i {
+            animation: bounceDown 1.5s infinite;
+            display: inline-block;
+        }
+        @keyframes bounceDown {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(4px);
+            }
+        }
+        /* ==================== 页脚 ==================== */
+        .site-footer {
+            background: #080b10;
+            padding: 40px 24px;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .site-footer p {
+            color: var(--color-text-muted);
+            font-size: 13px;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .site-footer .copyright {
+            margin-top: 12px;
+            color: #6b7a88;
+            font-size: 12px;
+        }
+        /* ==================== 响应式 ==================== */
+        @media (max-width: 992px) {
+            .hero-content {
+                flex-direction: column;
+                text-align: center;
+                padding-top: 80px;
+                padding-bottom: 60px;
+            }
+            .hero-left {
+                align-items: center;
+            }
+            .hero-left h1 {
+                font-size: 32px;
+            }
+            .hero-desc {
+                text-align: center;
+            }
+            .hero-tags {
+                justify-content: center;
+            }
+            .hero-buttons {
+                justify-content: center;
+            }
+            .monitor-window {
+                max-width: 460px;
+            }
+            .advantage-grid,
+            .video-grid,
+            .news-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .comment-container {
+                flex-direction: column;
+            }
+            .comment-form-wrap {
+                width: 100%;
+            }
+            .comment-scroll {
+                height: 450px;
+            }
+        }
+        @media (max-width: 640px) {
+            .nav-menu {
+                display: none;
+            }
+            .hero {
+                min-height: 600px;
+                height: auto;
+                padding: 40px 0;
+            }
+            .hero-content {
+                gap: 30px;
+            }
+            .hero-left h1 {
+                font-size: 26px;
+            }
+            .monitor-body {
+                flex-direction: column;
+                padding: 16px;
+            }
+            .monitor-left,
+            .monitor-center,
+            .monitor-right {
+                width: 100%;
+            }
+            .advantage-grid,
+            .video-grid,
+            .news-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .section {
+                padding: 50px 16px;
+            }
+            #section-advantage,
+            #section-news {
+                padding: 50px 16px;
+            }
+            .comment-container {
+                padding: 16px;
+                margin-top: 24px;
+            }
+            .comment-form-wrap .inner-card {
+                padding: 18px;
+            }
+            .site-nav .logo-text {
+                font-size: 14px;
+            }
+        }
+        /* 加载淡入动画 */
+        body {
+            animation: pageFadeIn 0.6s ease-out;
+        }
+        @keyframes pageFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(8px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶部滚动进度条 -->
+    <div class="page-progress" id="pageProgress"></div>
+    <!-- ==================== 固定导航栏 ==================== -->
+    <nav class="site-nav">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon"><i class="fas fa-shield-halved"></i></div>
+                <span class="logo-text">176精品复古传奇私服</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#hero">首页</a></li>
+                <li><a href="#section-advantage">核心优势</a></li>
+                <li><a href="#section-video">精选视频</a></li>
+                <li><a href="#section-news">相关资讯</a></li>
+                <li><a href="#section-faq">常见问题</a></li>
+                <li><a href="#section-comment">玩家留言</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- ==================== 首屏Banner ==================== -->
+    <header class="hero" id="hero">
+        <canvas id="particle-canvas"></canvas>
+        <div class="hero-content">
+            <div class="hero-left">
+                <span class="hero-tag"><i class="fas fa-fire"></i> 火爆开服 万人同屏</span>
+                <h1>176精品复古传奇私服</h1>
+                <p class="hero-desc">原汁原味1.76版本，战法道三职业全面平衡<br>超高爆率经典地图，散人打金自由交易</p>
+                <div class="hero-tags">
+                    <span>复古怀旧</span>
+                    <span>超高爆率</span>
+                    <span>自由交易</span>
+                    <span>沙巴克攻城</span>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#" class="btn-primary"><i class="fas fa-play"></i> 开始游戏</a>
+                    <a href="#" class="btn-secondary">了解更多</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="monitor-window">
+                    <div class="monitor-status">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="monitor-title">176传奇·游戏面板</span>
+                    </div>
+                    <div class="monitor-body">
+                        <div class="monitor-left">
+                            <div class="product-icon"><i class="fas fa-gamepad"></i></div>
+                            <span class="product-name">176精品复古<br>传奇私服</span>
+                        </div>
+                        <div class="monitor-center">
+                            <svg class="ring-gauge" viewBox="0 0 120 120">
+                                <circle class="ring-bg" cx="60" cy="60" r="50"></circle>
+                                <circle class="ring-fg" cx="60" cy="60" r="50"></circle>
+                            </svg>
+                            <span class="ring-text">爆率<br>86%</span>
+                        </div>
+                        <div class="monitor-right">
+                            <div class="stat-item"><span class="stat-label">在线人数</span><span class="stat-value">18,652</span></div>
+                            <div class="stat-item"><span class="stat-label">服务器</span><span class="stat-value">1.76怀旧</span></div>
+                            <div class="stat-item"><span class="stat-label">版本</span><span class="stat-value">V3.2.1</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ==================== 核心优势模块 ==================== -->
+    <section id="section-advantage">
+        <div class="section-inner">
+            <div class="section-header">
+                <h2>核心优势</h2>
+                <p>选择176精品复古传奇私服的六大理由</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="advantage-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-server"></i></div>
+                    <h3>稳定流畅</h3>
+                    <p>高防物理机部署，全天候稳定不卡顿，万人同屏攻城不延迟</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-gem"></i></div>
+                    <h3>超高爆率</h3>
+                    <p>经典地图BOSS掉落全面优化，稀有装备爆率提升1.5倍</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-clock-rotate-left"></i></div>
+                    <h3>经典版本</h3>
+                    <p>1.76版本原版数据复刻，画风、技能、地图原汁原味重现</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-handshake"></i></div>
+                    <h3>自由交易</h3>
+                    <p>内置摆摊及拍卖行系统，装备材料自由流通，无绑定限制</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-coins"></i></div>
+                    <h3>散人打金</h3>
+                    <p>公平的经济体系，散人也能靠打金赚取元宝，享受搬砖乐趣</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-scale-balanced"></i></div>
+                    <h3>公平竞技</h3>
+                    <p>无商城无内购，所有装备材料来源透明，技术决定胜负</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 精选视频模块 ==================== -->
+    <section id="section-video">
+        <div class="section-header">
+            <h2>精选 <span style="color:var(--color-primary)">视频</span> 攻略</h2>
+            <p>热门玩法、BOSS攻略、职业展示一站式观看</p>
+        </div>
+        <div class="video-grid">
+            <div class="video-card">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#1a2a3a,#2d4a6a);">
+                    <span class="category-tag"><i class="fas fa-crosshairs"></i> 攻城战</span>
+                    <div class="play-btn"><i class="fas fa-play"></i></div>
+                    <span class="video-duration">12:30</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">沙巴克攻城战实录</h3>
+                    <p class="video-desc">经典1.76版本最热血攻城战，万人同屏混战实况录像。</p>
+                    <div class="video-meta">
+                        <span><i class="fas fa-eye"></i>2.3w</span>
+                        <span><i class="fas fa-thumbs-up"></i>1560</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">热门</span>
+                        <span class="tag">攻城</span>
+                        <span class="tag">团战</span>
+                    </div>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#2a1a3a,#4a2d6a);">
+                    <span class="category-tag"><i class="fas fa-book"></i> 教学</span>
+                    <div class="play-btn"><i class="fas fa-play"></i></div>
+                    <span class="video-duration">08:45</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">焰火屠魔打法教学</h3>
+                    <p class="video-desc">组队副本最佳配置与走位技巧，轻松通关焰火屠魔。</p>
+                    <div class="video-meta">
+                        <span><i class="fas fa-eye"></i>1.8w</span>
+                        <span><i class="fas fa-thumbs-up"></i>980</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">攻略</span>
+                        <span class="tag">PVE</span>
+                    </div>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#1a3a2a,#2d6a4a);">
+                    <span class="category-tag"><i class="fas fa-dragon"></i> BOSS</span>
+                    <div class="play-btn"><i class="fas fa-play"></i></div>
+                    <span class="video-duration">10:20</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">祖玛教主速通指南</h3>
+                    <p class="video-desc">十分钟搞定祖玛教主，教你卡地形无伤击杀。</p>
+                    <div class="video-meta">
+                        <span><i class="fas fa-eye"></i>1.5w</span>
+                        <span><i class="fas fa-thumbs-up"></i>870</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag">BOSS</span>
+                        <span class="tag">攻略</span>
+                    </div>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#3a1a1a,#6a2d2d);">
+                    <span class="category-tag"><i class="fas fa-wand-sparkles"></i> 法师</span>
+                    <div class="play-btn"><i class="fas fa-play"></i></div>
+                    <span class="video-duration">15:10</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">法师单刷赤月老巢</h3>
+                    <p class="video-desc">走位与技能衔接完美结合，法师极限单刷赤月。</p>
+                    <div class="video-meta">
+                        <span><i class="fas fa-eye"></i>3.1w</span>
+                        <span><i class="fas fa-thumbs-up"></i>2300</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">热门</span>
+                        <span class="tag">职业</span>
+                        <span class="tag">单刷</span>
+                    </div>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#1a1a3a,#2d2d6a);">
+                    <span class="category-tag"><i class="fas fa-swords"></i> PK</span>
+                    <div class="play-btn"><i class="fas fa-play"></i></div>
+                    <span class="video-duration">09:55</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">战士PK技巧合集</h3>
+                    <p class="video-desc">高爆斩杀连招教学，全面解析战士1v1对战思路。</p>
+                    <div class="video-meta">
+                        <span><i class="fas fa-eye"></i>2.7w</span>
+                        <span><i class="fas fa-thumbs-up"></i>1980</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag">PK</span>
+                        <span class="tag">战士</span>
+                    </div>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#3a3a1a,#6a6a2d);">
+                    <span class="category-tag"><i class="fas fa-bone"></i> 道士</span>
+                    <div class="play-btn"><i class="fas fa-play"></i></div>
+                    <span class="video-duration">11:40</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">道士神兽宝宝培养</h3>
+                    <p class="video-desc">从召唤到神兽进阶全攻略，保姆级培养教程。</p>
+                    <div class="video-meta">
+                        <span><i class="fas fa-eye"></i>1.2w</span>
+                        <span><i class="fas fa-thumbs-up"></i>760</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">攻略</span>
+                        <span class="tag">道士</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 相关资讯模块 ==================== -->
+    <section id="section-news">
+        <div class="section-inner">
+            <div class="section-header">
+                <h2>相关资讯</h2>
+                <p>游戏公告、版本更新、活动福利第一手掌握</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="news-grid" id="newsGrid">
+                <div class="news-card">
+                    <span class="news-date">2026-04-26</span>
+                    <h3 class="news-title">176精品复古传奇私服新服「风云再现」震撼开启</h3>
+                    <p class="news-summary">经典1.76版本全新服务器上线，海量福利活动同步开启，注册即送新手大礼包。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <span class="news-date">2026-04-23</span>
+                    <h3 class="news-title">本周屠龙使者活动限时开启，参与赢取稀有武器</h3>
+                    <p class="news-summary">活动期间击杀任意BOSS有几率触发屠龙使者降临，击败后可获得屠龙级神兵。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <span class="news-date">2026-04-20</span>
+                    <h3 class="news-title">玩家心得：散人玩家如何快速升到35级全攻略</h3>
+                    <p class="news-summary">老兵分享经验心得，教你避开升级陷阱，利用每日任务和野怪刷新点效率练级。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <span class="news-date">2026-04-17</span>
+                    <h3 class="news-title">沙巴克攻城战战报：布衣盟成功卫冕沙巴克城主宝座</h3>
+                    <p class="news-summary">昨晚沙巴克攻城战精彩落幕，布衣行会凭借出色战术配合成功守城，获全服敬仰。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <span class="news-date">2026-04-14</span>
+                    <h3 class="news-title">版本更新公告：新增装备分解系统，装备回收更便捷</h3>
+                    <p class="news-summary">本次更新增加了装备分解功能，玩家可将多余装备分解为材料，用于打造高级装备。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <span class="news-date">2026-04-11</span>
+                    <h3 class="news-title">五一劳动节双倍经验活动即将上线</h3>
+                    <p class="news-summary">五一假期期间开启全服双倍经验、双倍爆率活动，更有劳动节限定称号等你领取。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 常见问题FAQ模块 ==================== -->
+    <section id="section-faq">
+        <div class="section-header">
+            <h2>常见问题</h2>
+            <p>关于176精品复古传奇私服，你想知道的都在这里</p>
+        </div>
+        <div class="faq-list" id="faqList">
+            <div class="faq-item active">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <i class="fas fa-circle-question"></i>
+                    <h3>传奇1.76版本中三大经典职业分别有什么特色？</h3>
+                    <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="faq-answer">
+                    <ul class="faq-answer-list">
+                        <li>战士：近战高爆发，HP成长最高，配备重装后抗击打能力极强。</li>
+                        <li>法师：远程范围输出，AOE清怪效率第一，但血量较低需要走位。</li>
+                        <li>道士：辅助与召唤兼备，拥有治疗术、隐身术和神兽宝宝，单刷容错率高。</li>
+                        <li>三职业互相克制：战士克道士，道士克法师，法师克战士，PK讲究策略。</li>
+                        <li>组队时三职业互补，团队副本推荐战法道铁三角组合。</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <i class="fas fa-circle-question"></i>
+                    <h3>沙巴克攻城战需要多少级才能参与？</h3>
+                    <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="faq-answer">
+                    <ul class="faq-answer-list">
+                        <li>参与攻城战最低角色等级需达到35级，以角色面板等级为准。</li>
+                        <li>行会会长需在攻城战开始前2小时在沙巴克使者处提交申请。</li>
+                        <li>散人玩家可加入任意一方行会参与攻城，或以自由人身份旁观。</li>
+                        <li>攻城战期间死亡不掉落装备和经验，可无限次数复活再战。</li>
+                        <li>获胜行会成员将获得专属攻城称号与沙巴克宝箱奖励。</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <i class="fas fa-circle-question"></i>
+                    <h3>道士召唤神兽有什么前置任务要求？</h3>
+                    <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="faq-answer">
+                    <ul class="faq-answer-list">
+                        <li>角色等级必须达到35级，且已完成道士职业转职任务。</li>
+                        <li>需要学习「召唤神兽」技能书，该技能书尸王有几率掉落。</li>
+                        <li>召唤过程消耗一个召唤符与30点魔法值，召唤符可在杂货店购买。</li>
+                        <li>神兽的等级与角色道术上限正相关，道术越高召唤的神兽越强。</li>
+                        <li>神兽不会主动攻击玩家，但在主人受攻击时会自动还击。</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <i class="fas fa-circle-question"></i>
+                    <h3>176精品复古传奇私服有哪些BOSS地图？</h3>
+                    <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="faq-answer">
+                    <ul class="faq-answer-list">
+                        <li>祖玛教主：位于祖玛寺庙第七层，掉落屠龙、龙纹剑等高级武器。</li>
+                        <li>赤月恶魔：赤月老巢终极BOSS，掉落圣战、法神、天尊套装部件。</li>
+                        <li>沃玛教主：沃玛寺庙三层，适合中期玩家挑战，掉落沃玛系列装备。</li>
+                        <li>触龙神：隐藏在未知暗殿的精英BOSS，刷新时间不固定。</li>
+                        <li>沙巴克藏宝阁：每周六开放的专属地图，内含大量精英怪与最终宝箱。</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <i class="fas fa-circle-question"></i>
+                    <h3>游戏内装备强化系统的成功率受什么影响？</h3>
+                    <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="faq-answer">
+                    <ul class="faq-answer-list">
+                        <li>装备强化成功率主要受强化等级影响，+1至+3成功率极高。</li>
+                        <li>从+4开始成功率逐步下降，+7以上建议使用幸运符道具。</li>
+                        <li>强化失败不会导致装备消失，但会降级1级并消耗材料。</li>
+                        <li>使用「祝福油」可为武器添加幸运值，幸运越高发挥最大伤害概率越大。</li>
+                        <li>强化材料可通过分解同等级装备获得，野外BOSS也会掉落。</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <i class="fas fa-circle-question"></i>
+                    <h3>散人打金玩家如何在复古传奇中快速积累资源？</h3>
+                    <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="faq-answer">
+                    <ul class="faq-answer-list">
+                        <li>选择道士职业，利用神兽挂机刷低阶BOSS效率最高且消耗小。</li>
+                        <li>每日必做跑环任务，可获得金币、经验以及随机材料箱。</li>
+                        <li>关注世界BOSS刷新时间，提前蹲点争夺首杀有几率一夜暴富。</li>
+                        <li>收集散装材料（如黑铁矿石）在世界频道分批次出售，价格更优。</li>
+                        <li>加入活跃行会，参加攻城和行会活动，赢取稀有道具后结算分红。</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 评论留言模块 ==================== -->
+    <section id="section-comment">
+        <div class="section-header">
+            <h2>玩家留言板</h2>
+            <p>来自各路传奇老铁的真实声音</p>
+            <div class="section-divider"></div>
+        </div>
+        <div class="comment-container">
+            <div class="comment-form-wrap">
+                <div class="inner-card">
+                    <input type="text" placeholder="你的昵称" maxlength="16">
+                    <textarea placeholder="写下你对本站剧集、功能的看法与建议..."></textarea>
+                    <button class="comment-submit-btn"><i class="fas fa-arrow-up"></i> 发布留言</button>
+                </div>
+            </div>
+            <div class="comment-list-wrap">
+                <div class="comment-scroll" id="commentScroll"></div>
+                <p class="comment-tip"><i class="fas fa-chevron-down"></i> 向下滑动查看更多留言</p>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 页脚 ==================== -->
+    <footer class="site-footer">
+        <p>本站为176精品复古传奇私服唯一官方网站，提供最新开服信息、版本更新、玩法攻略与玩家交流平台。</p>
+        <p>本站资源来源于网络，仅供学习交流使用，禁止用于商业用途。如果侵犯了您的权益，请及时联系我们删除。</p>
+        <p class="copyright">© 2026 176精品复古传奇私服 All Rights Reserved.</p>
+    </footer>
+    <!-- 结构化数据 -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            { "@type": "Question", "name": "传奇1.76版本中三大经典职业分别有什么特色？", "acceptedAnswer": { "@type": "Answer", "text": "战士近战高爆发HP成长最高；法师远程范围输出AOE清怪效率第一；道士辅助与召唤兼备拥有治疗术隐身术和神兽宝宝，三职业互相克制组队推荐铁三角组合。" } },
+            { "@type": "Question", "name": "沙巴克攻城战需要多少级才能参与？", "acceptedAnswer": { "@type": "Answer", "text": "参与攻城战最低角色等级需达到35级，行会会长需提前2小时提交申请，攻城战期间死亡不掉落装备，获胜行会将获得专属称号与沙巴克宝箱奖励。" } },
+            { "@type": "Question", "name": "道士召唤神兽有什么前置任务要求？", "acceptedAnswer": { "@type": "Answer", "text": "角色等级需达到35级，学习召唤神兽技能书，召唤时消耗一个召唤符与30点魔法值，神兽等级与角色道术正相关。" } },
+            { "@type": "Question", "name": "176精品复古传奇私服有哪些BOSS地图？", "acceptedAnswer": { "@type": "Answer", "text": "祖玛教主位于祖玛寺庙七层，赤月恶魔位于赤月老巢，沃玛教主位于沃玛寺庙三层，触龙神在未知暗殿，沙巴克藏宝阁每周六开放。" } },
+            { "@type": "Question", "name": "游戏内装备强化系统的成功率受什么影响？", "acceptedAnswer": { "@type": "Answer", "text": "装备强化成功率受强化等级影响，+4后成功率下降，+7以上建议使用幸运符，失败会降级装备不消失，祝福油可提升武器幸运值。" } },
+            { "@type": "Question", "name": "散人打金玩家如何在复古传奇中快速积累资源？", "acceptedAnswer": { "@type": "Answer", "text": "选择道士职业挂机刷BOSS，完成跑环任务，蹲点世界BOSS，出售黑铁矿石等材料，加入活跃行会参与攻城分红。" } }
+        ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "176精品复古传奇私服精选视频攻略合集",
+        "description": "沙巴克攻城战实录、焰火屠魔打法教学、祖玛教主速通等传奇经典玩法视频攻略。",
+        "thumbnailUrl": "https://www.example.com/thumb.jpg",
+        "uploadDate": "2026-04-15T10:00:00+08:00",
+        "publisher": { "@type": "Organization", "name": "176精品复古传奇私服" }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "name": "176精品复古传奇私服新服「风云再现」震撼开启",
+        "headline": "176精品复古传奇私服新服「风云再现」震撼开启",
+        "datePublished": "2026-04-26T08:00:00+08:00",
+        "dateModified": "2026-04-26T10:00:00+08:00",
+        "author": { "@type": "Organization", "name": "176精品复古传奇私服" },
+        "publisher": { "@type": "Organization", "name": "176精品复古传奇私服" }
+    }
+    </script>
+    <script>
+        // ==================== 页面加载滚动进度条 ====================
+        const progressBar = document.getElementById('pageProgress');
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const percent = (scrollTop / docHeight) * 100;
+            progressBar.style.width = percent + '%';
+        });
+        // ==================== 粒子背景特效 ====================
+        const canvas = document.getElementById('particle-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        let animFrame;
+        function resizeCanvas() {
+            canvas.width = canvas.offsetWidth;
+            canvas.height = canvas.offsetHeight;
+            particles = [];
+            const count = Math.min(60, Math.floor(canvas.width / 24));
+            for (let i = 0; i < count; i++) {
+                particles.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    size: Math.random() * 2 + 0.5,
+                    speedX: (Math.random() - 0.5) * 0.4,
+                    speedY: (Math.random() - 0.5) * 0.3,
+                    opacity: Math.random() * 0.5 + 0.1
+                });
+            }
+        }
+        function drawParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => {
+                p.x += p.speedX;
+                p.y += p.speedY;
+                if (p.x < 0 || p.x > canvas.width) p.speedX *= -1;
+                if (p.y < 0 || p.y > canvas.height) p.speedY *= -1;
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(212, 165, 116, ${p.opacity})`;
+                ctx.fill();
+            });
+            animFrame = requestAnimationFrame(drawParticles);
+        }
+        window.addEventListener('resize', () => {
+            resizeCanvas();
+        });
+        resizeCanvas();
+        drawParticles();
+        // ==================== FAQ手风琴交互 ====================
+        function toggleFaq(el) {
+            const item = el.parentNode;
+            const allItems = document.querySelectorAll('.faq-item');
+            if (item.classList.contains('active')) {
+                item.classList.remove('active');
+                return;
+            }
+            allItems.forEach(i => i.classList.remove('active'));
+            item.classList.add('active');
+        }
+        // ==================== 评论数据与动态渲染 ====================
+        const commentData = [
+            { user: "热血老张", time: "2026-04-30 09:32", tag: "热议", like: 125, reply: 12, content: "这服真的稳，从开服玩到现在没掉过线，GM也很负责。" },
+            { user: "孤独一刀", time: "2026-04-30 08:57", tag: "好评", like: 89, reply: 5, content: "176版本爷青回！组队打沙巴克的感觉太爽了。" },
+            { user: "夜空繁星", time: "2026-04-30 08:12", tag: "热门", like: 320, reply: 28, content: "新人刚来，求带！哪个行会收人啊？" },
+            { user: "剑指苍穹", time: "2026-04-30 07:45", tag: "观点", like: 76, reply: 8, content: "法师单刷赤月老巢那波操作确实帅，学习了。" },
+            { user: "柔情似水", time: "2026-04-30 07:20", tag: "讨论", like: 45, reply: 15, content: "你们觉得战士和道士PK谁更强？我觉得战士后期太猛。" },
+            { user: "霸天虎魂", time: "2026-04-30 06:55", tag: "催更", like: 210, reply: 22, content: "什么时候开新服啊，老服人快满了，赶紧安排！" },
+            { user: "燕北孤狼", time: "2026-04-30 06:30", tag: "好评", like: 67, reply: 3, content: "这版本爆率真的良心，散人也能混得动。" },
+            { user: "夜雨声烦", time: "2026-04-30 05:48", tag: "理性", like: 34, reply: 6, content: "建议新手先玩道士，神兽宝宝能帮你很多。" },
+            { user: "踏雪无痕", time: "2026-04-30 05:10", tag: "精彩", like: 152, reply: 9, content: "昨天的沙巴克攻城战看了重播，布衣盟战术清晰，值得学习。" },
+            { user: "大魔王小跟班", time: "2026-04-30 04:36", tag: "讨论", like: 92, reply: 14, content: "求一套战士PK连招思路，总是被法师风筝。" },
+            { user: "零点风景", time: "2026-04-29 23:50", tag: "好评", like: 58, reply: 4, content: "装备分解功能非常实用，多余的装备终于有地方处理了。" },
+            { user: "逆风而行", time: "2026-04-29 22:15", tag: "观点", like: 103, reply: 11, content: "个人觉得176版本比后面那些花里胡哨的版本好玩多了。" },
+            { user: "月下独酌", time: "2026-04-29 21:40", tag: "热议", like: 77, reply: 7, content: "更新后的游戏好流畅，明显优化过，给技术点个赞。" },
+            { user: "狂飙老哥", time: "2026-04-29 20:55", tag: "热门", like: 340, reply: 35, content: "五一双倍经验必须冲！求组队刷祖玛。" },
+            { user: "不灭神话", time: "2026-04-29 19:30", tag: "催更", like: 88, reply: 10, content: "建议增加新的BOSS地图，老图都刷腻了。" },
+            { user: "醉酒当歌", time: "2026-04-29 18:45", tag: "理性", like: 61, reply: 5, content: "游戏内置拍卖行很方便，比摆摊效率高多了。" },
+            { user: "小楼听雨", time: "2026-04-29 17:20", tag: "好评", like: 49, reply: 2, content: "GM处理问题很快，昨天反馈的账号问题半小时就解决了。" },
+            { user: "血色浪漫", time: "2026-04-29 16:10", tag: "精彩", like: 134, reply: 12, content: "祖玛教主速通那个视频太实用了，照着打一次过！" },
+            { user: "飞翔的荷兰人", time: "2026-04-29 15:05", tag: "讨论", like: 42, reply: 9, content: "散人打金真的能赚到吗？有朋友带我入坑吗？" },
+            { user: "暗夜刺客", time: "2026-04-29 14:22", tag: "观点", like: 70, reply: 6, content: "游戏福利挺多的，登录送装备礼包很给力。" },
+            { user: "一生所爱", time: "2026-04-29 13:18", tag: "热门", like: 265, reply: 18, content: "刚下载完，画质比想象中好，复古风格很正。" },
+            { user: "攻城狮阿伟", time: "2026-04-29 12:40", tag: "理性", like: 55, reply: 4, content: "建议新手先做跑环任务升级很快，不用急着打BOSS。" },
+            { user: "游戏人间", time: "2026-04-29 11:26", tag: "热议", like: 98, reply: 8, content: "沙巴克攻城战太吃指挥了，攻城方战术有问题。" },
+            { user: "一只小怪兽", time: "2026-04-29 10:12", tag: "好评", like: 73, reply: 5, content: "收藏了战士PK技巧合集，反复看反复学，现在能打赢同级了。" },
+            { user: "冷月无声", time: "2026-04-29 09:08", tag: "催更", like: 145, reply: 13, content: "什么时候出新活动啊，迫不及待想玩新内容了！" },
+            { user: "风清扬", time: "2026-04-29 08:30", tag: "观点", like: 39, reply: 3, content: "1.76版本的经济系统做得很平衡，没有那种充钱就无敌的感觉。" },
+            { user: "破碎虚空", time: "2026-04-29 07:15", tag: "热议", like: 110, reply: 16, content: "法师单刷赤月老巢的视频有点东西，但操作要求太高了。" },
+            { user: "笑看风云", time: "2026-04-29 06:50", tag: "讨论", like: 66, reply: 7, content: "你们觉得屠龙使者活动掉率高不高？我刷了三次还没见到。" },
+            { user: "流浪者之歌", time: "2026-04-29 05:35", tag: "好评", like: 83, reply: 6, content: "散人玩家表示这服真的很友好，不肝不氪也能玩得动。" },
+            { user: "武当王也", time: "2026-04-29 04:20", tag: "理性", like: 47, reply: 4, content: "建议增加个交易记录查询功能，有时候卖东西忘了价格。" },
+            { user: "心跳回忆", time: "2026-04-29 03:10", tag: "精彩", like: 120, reply: 10, content: "沙巴克战报那篇文章写得热血沸腾，身临其境的感觉。" },
+            { user: "独行侠", time: "2026-04-29 02:00", tag: "催更", like: 92, reply: 8, content: "求开个道士专区的教学视频，想学学PK操作。" },
+            { user: "青山绿水", time: "2026-04-29 01:25", tag: "热门", like: 180, reply: 14, content: "五一活动能不能给力点？期待双倍爆率！" },
+            { user: "霹雳贝贝", time: "2026-04-29 00:40", tag: "讨论", like: 54, reply: 5, content: "有没有一起组队去赤月老巢刷赤月恶魔的？" },
+            { user: "快乐肥宅水", time: "2026-04-28 23:55", tag: "好评", like: 101, reply: 9, content: "服务器稳定不卡，打团本也没见延迟，体验很好。" },
+            { user: "风一样自由", time: "2026-04-28 22:20", tag: "观点", like: 68, reply: 7, content: "装备分解系统很人性化，终于不用为背包满发愁了。" },
+            { user: "薄荷糖微凉", time: "2026-04-28 21:35", tag: "热议", like: 130, reply: 12, content: "新服「风云再现」人多不多？有没有一起冲级的？" },
+            { user: "一曲肝肠断", time: "2026-04-28 20:10", tag: "理性", like: 31, reply: 3, content: "建议官方每周发布服务器数据报告，让玩家了解状态。" },
+            { user: "烈火焚天", time: "2026-04-28 19:25", tag: "热门", like: 220, reply: 25, content: "屠龙使者那活动太火了，祖玛三层人山人海！" },
+            { user: "雪落无痕", time: "2026-04-28 18:05", tag: "好评", like: 86, reply: 6, content: "神兽宝宝培养攻略很详细，终于把神兽升到七级了。" },
+            { user: "逆天小剑", time: "2026-04-28 17:30", tag: "精彩", like: 44, reply: 4, content: "攻城战视频的解说声音听着舒服，讲解也到位。" },
+            { user: "云淡风轻", time: "2026-04-28 16:40", tag: "讨论", like: 90, reply: 11, content: "新手选择战士还是法师？好纠结，求推荐。" },
+            { user: "孤傲的狼", time: "2026-04-28 15:15", tag: "催更", like: 105, reply: 9, content: "快更新新地图！老玩家感觉内容有点不够玩了。" },
+            { user: "青春已逝", time: "2026-04-28 14:00", tag: "理性", like: 57, reply: 4, content: "希望增加装备对比功能，换装备的时候更直观。" },
+            { user: "神秘人X", time: "2026-04-28 13:20", tag: "热议", like: 76, reply: 6, content: "这个私服比其他176服做得好，爆率和平衡都合理。" },
+            { user: "星星点灯", time: "2026-04-28 12:10", tag: "好评", like: 64, reply: 3, content: "刚玩一周，已经35级了，体验真的很顺滑。" },
+            { user: "光头强也玩", time: "2026-04-28 11:05", tag: "观点", like: 38, reply: 5, content: "战士PK教学视频很实用，已经收藏慢慢学。" },
+            { user: "紫电清霜", time: "2026-04-28 10:20", tag: "热门", like: 190, reply: 16, content: "沙巴克城战布衣盟守得漂亮！下次我们也要拿城主！" },
+            { user: "晚风轻拂", time: "2026-04-28 09:40", tag: "讨论", like: 29, reply: 2, content: "交易系统做得不错，摆摊+拍卖行都很方便。" },
+            { user: "星光璀璨", time: "2026-04-28 08:30", tag: "好评", like: 81, reply: 7, content: "GM认真负责，昨晚反应的BUG今早就修了，给力！" }
+        ];
+        // 按时间降序排列
+        commentData.sort((a, b) => new Date(b.time) - new Date(a.time));
+        const commentScroll = document.getElementById('commentScroll');
+        commentData.forEach((c, idx) => {
+            const card = document.createElement('div');
+            card.className = 'comment-card';
+            const avatarLetter = c.user.charAt(0).toUpperCase();
+            const tagMap = {
+                "热议": "fa-fire",
+                "理性": "fa-scale-balanced",
+                "热门": "fa-arrow-trend-up",
+                "观点": "fa-lightbulb",
+                "精彩": "fa-star",
+                "讨论": "fa-comments",
+                "催更": "fa-bell",
+                "好评": "fa-thumbs-up"
+            };
+            card.innerHTML = `
+                <div class="comment-header">
+                    <div class="comment-avatar">${avatarLetter}</div>
+                    <span class="comment-nickname">${c.user}</span>
+                    <span class="comment-time">${c.time}</span>
+                </div>
+                <div class="comment-tag-row">
+                    <span class="comment-tag"><i class="fas ${tagMap[c.tag] || 'fa-tag'}"></i> ${c.tag}</span>
+                </div>
+                <p class="comment-content">${c.content}</p>
+                <div class="comment-footer">
+                    <button class="comment-reply-btn"><i class="fas fa-reply"></i> 回复</button>
+                    <div class="comment-actions">
+                        <span><i class="fas fa-thumbs-up"></i> ${c.like}</span>
+                        <span><i class="fas fa-comment"></i> ${c.reply}</span>
+                    </div>
+                </div>
+            `;
+            commentScroll.appendChild(card);
+        });
+        // ==================== 发布留言按钮交互 ====================
+        const submitBtn = document.querySelector('.comment-submit-btn');
+        submitBtn.addEventListener('click', function() {
+            const nickname = document.querySelector('.comment-form-wrap input');
+            const textarea = document.querySelector('.comment-form-wrap textarea');
+            const nickVal = nickname.value.trim();
+            const contentVal = textarea.value.trim();
+            if (!nickVal || !contentVal) {
+                alert('请填写昵称和留言内容');
+                return;
+            }
+            const now = new Date();
+            const pad = n => String(n).padStart(2, '0');
+            const timeStr = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate()) + ' ' +
+                pad(now.getHours()) + ':' + pad(now.getMinutes());
+            const card = document.createElement('div');
+            card.className = 'comment-card';
+            card.innerHTML = `
+                <div class="comment-header">
+                    <div class="comment-avatar">${nickVal.charAt(0).toUpperCase()}</div>
+                    <span class="comment-nickname">${nickVal}</span>
+                    <span class="comment-time">${timeStr}</span>
+                </div>
+                <div class="comment-tag-row">
+                    <span class="comment-tag"><i class="fas fa-thumbs-up"></i> 好评</span>
+                </div>
+                <p class="comment-content">${contentVal}</p>
+                <div class="comment-footer">
+                    <button class="comment-reply-btn"><i class="fas fa-reply"></i> 回复</button>
+                    <div class="comment-actions">
+                        <span><i class="fas fa-thumbs-up"></i> 0</span>
+                        <span><i class="fas fa-comment"></i> 0</span>
+                    </div>
+                </div>
+            `;
+            commentScroll.prepend(card);
+            nickname.value = '';
+            textarea.value = '';
+            commentScroll.scrollTop = 0;
+        });
+    </script>
+</body>
+</html>
